@@ -1,1 +1,1 @@
-{"serve":"npx vite preview --port 4173 --strictPort","url":"http://localhost:4173/","pages":["","#rankings","#board","#tendencies","#scouting","#trades","#roto","#week","#memo"]}
+{"serve":"npx vite preview --port 4173 --strictPort","url":"http://localhost:4173/","pages":["","#rankings","#model","#board","#tendencies","#scouting","#trades","#roto","#week","#memo"]}
