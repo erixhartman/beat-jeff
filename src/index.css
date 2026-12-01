@@ -319,3 +319,11 @@ footer.site {
   .scoreboard { padding: 14px 10px; border-width: 5px; }
   .scoreboard-title { text-align: left; font-size: 16px; letter-spacing: 1px; }
 }
+
+/* Model lab: compact category-weight bars, no chart dependency. */
+.weight-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px 28px; max-width:760px; margin:0 0 22px; }
+.weight-row { display:grid; grid-template-columns:42px minmax(0,1fr) 54px; gap:8px; align-items:center; font:500 15px/1.3 var(--font-table); }
+.weight-row strong { text-align:right; font-variant-numeric:tabular-nums; }
+.weight-track { display:block; height:12px; background:var(--stripe); border:1px solid var(--rule); }
+.weight-track > span { display:block; height:100%; background:var(--board); max-width:100%; }
+@media(max-width:600px){ .weight-grid { grid-template-columns:minmax(0,1fr); } .model-lab .search { min-width:0; width:100%; } }

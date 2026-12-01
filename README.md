@@ -8,6 +8,7 @@ A draft and season planner for Jeters Never Prosper, a 12-team Yahoo head-to-hea
 | --- | --- |
 | Beat Jeff | Scores every regular-season week since 2023 as if Eric had played Jeff, on a Wrigley-style scoreboard, plus the categories where Jeff wins. |
 | Rankings | The top 250 hitters and pitchers of 2026 (2027 once projections are loaded), re-scored on this league's 12 categories and weighted by how much each category decided matchups here. Sortable by every category, filterable by position. |
+| Model lab | Compare equal and league-weighted player ranks across the full scored pool; see the exploratory held-out team-level validation. |
 | Draft board | A live board for draft day from the 12th pick: mark picks as they happen, see who'll likely still be there at your next turn, and watch your team's category profile fill in. Saves in your browser. |
 | How we draft | What this league takes in each round, what it returns, when the starter and closer runs begin, late steals and early busts. |
 | Scouting | One card per 2027 rival: finishes, draft habits, pickups, trade partners and weak categories. |
@@ -23,6 +24,10 @@ Each 2026 hitter (150+ AB) and pitcher (20+ IP) gets a z-score in each category 
 Positions follow Yahoo's rule of 5 starts or 10 games at a position in 2026. Pitchers are SP with 5+ starts and RP with 10+ relief appearances.
 
 This is last season's value, not a 2027 projection. The NBC/Rotoworld and Pitcher List columns show where the experts have each player for 2027.
+
+## Model validation
+
+Run `node pipeline/validate_model.mjs` to reproduce the exploratory 2023–25 train / 2026 holdout. Early weeks (1–8) all-play category rates predict later actual head-to-head category win share. Historical weights are fit on training data only; the deployed full-history player rankings are not validated by this diagnostic. Results show no clear predictive advantage over equal weighting. The comparison holds the original category z-scores fixed and recalculates each model's hitter/pitcher replacement baseline. See Model lab for assumptions and limitations.
 
 ## Data
 

@@ -81,6 +81,7 @@ export default function Rankings() {
           </p>
         </>
       )}
+      <p className="note"><a href="#model">Explore the model: compare equal and league weights, and see the held-out validation.</a></p>
       <div className="controls">
         <div className="seg" role="group" aria-label="Player group">
           <button aria-pressed={g === 'B'} onClick={() => switchGroup('B')}>Hitters</button>
